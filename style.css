@@ -1,0 +1,13 @@
+img {
+    width: 1300px;
+    border: 1cm;
+    border-color: aqua;
+    border-radius: 1cm;
+    image-rendering: optimizeQuality;
+}
+body {
+    text-align: center;
+    font-family: fantasy;
+    background-color: coral;
+    font-size: 25px;
+}
